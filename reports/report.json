@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 330,
-  "totalDead": 691,
-  "uptime": "32.32%",
-  "scanDuration": "43.4s",
-  "lastScan": "2026-12-02T16:21:12.263Z",
+  "totalLive": 337,
+  "totalDead": 684,
+  "uptime": "33.01%",
+  "scanDuration": "72.3s",
+  "lastScan": "2026-12-03T10:26:33.077Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 330,
-      "dead": 691
+      "live": 337,
+      "dead": 684
     }
   },
   "channelStatistics": {
@@ -81,8 +81,13 @@
     },
     "SKY SPORTS": {
       "total": 11,
+      "live": 1,
+      "dead": 10
+    },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
       "live": 0,
-      "dead": 11
+      "dead": 13
     },
     "ASTRO": {
       "total": 1,
@@ -93,11 +98,6 @@
       "total": 59,
       "live": 29,
       "dead": 30
-    },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -119,15 +119,15 @@
       "live": 10,
       "dead": 32
     },
-    "TV SONY": {
-      "total": 7,
-      "live": 4,
-      "dead": 3
-    },
     "TV STAR SPORT INDIA": {
       "total": 10,
       "live": 0,
       "dead": 10
+    },
+    "TV SONY": {
+      "total": 7,
+      "live": 6,
+      "dead": 1
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
@@ -166,8 +166,8 @@
     },
     "Movies": {
       "total": 34,
-      "live": 7,
-      "dead": 27
+      "live": 8,
+      "dead": 26
     },
     "HBO GO": {
       "total": 10,
@@ -189,15 +189,15 @@
       "live": 12,
       "dead": 8
     },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
-    },
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
       "dead": 4
+    },
+    "🇧🇳 Brunai": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
     },
     "🇨🇳 China": {
       "total": 19,
@@ -221,8 +221,8 @@
     },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 7,
-      "dead": 17
+      "live": 9,
+      "dead": 15
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -231,8 +231,8 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 9,
-      "dead": 6
+      "live": 10,
+      "dead": 5
     },
     "KIDS": {
       "total": 35,
@@ -254,15 +254,15 @@
       "live": 1,
       "dead": 4
     },
-    "UPCOMING": {
-      "total": 59,
-      "live": 0,
-      "dead": 59
-    },
     "🐓ADU AYAM | SABUNG AYAM": {
       "total": 1,
       "live": 0,
       "dead": 1
+    },
+    "UPCOMING": {
+      "total": 59,
+      "live": 0,
+      "dead": 59
     },
     "LIVE EVENT | AFC Women’s Asian Cup": {
       "total": 1,
