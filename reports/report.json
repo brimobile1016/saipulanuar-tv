@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 338,
-  "totalDead": 683,
-  "uptime": "33.10%",
-  "scanDuration": "60.0s",
-  "lastScan": "2026-12-06T01:52:10.674Z",
+  "totalLive": 335,
+  "totalDead": 686,
+  "uptime": "32.81%",
+  "scanDuration": "77.5s",
+  "lastScan": "2026-12-06T17:19:33.701Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 338,
-      "dead": 683
+      "live": 335,
+      "dead": 686
     }
   },
   "channelStatistics": {
@@ -59,15 +59,15 @@
       "live": 4,
       "dead": 4
     },
-    "LIGA JERMAN": {
-      "total": 7,
-      "live": 1,
-      "dead": 6
-    },
     "LIGA CHAMPION🏆": {
       "total": 20,
       "live": 0,
       "dead": 20
+    },
+    "LIGA JERMAN": {
+      "total": 7,
+      "live": 1,
+      "dead": 6
     },
     "INDONESIA TV": {
       "total": 65,
@@ -156,8 +156,8 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 25,
-      "dead": 53
+      "live": 24,
+      "dead": 54
     },
     "MMA/UFC": {
       "total": 15,
@@ -184,15 +184,15 @@
       "live": 12,
       "dead": 8
     },
-    "🇰🇷 Korengan": {
-      "total": 5,
-      "live": 1,
-      "dead": 4
-    },
     "Fashion": {
       "total": 8,
       "live": 5,
       "dead": 3
+    },
+    "🇰🇷 Korengan": {
+      "total": 5,
+      "live": 1,
+      "dead": 4
     },
     "🇨🇳 China": {
       "total": 19,
@@ -209,20 +209,20 @@
       "live": 16,
       "dead": 0
     },
-    "🇲🇾 Malaysia": {
-      "total": 32,
-      "live": 6,
-      "dead": 26
-    },
     "🇮🇳 Hindi": {
       "total": 11,
       "live": 0,
       "dead": 11
     },
+    "🇲🇾 Malaysia": {
+      "total": 32,
+      "live": 6,
+      "dead": 26
+    },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 8,
-      "dead": 16
+      "live": 9,
+      "dead": 15
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -231,13 +231,13 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 10,
-      "dead": 5
+      "live": 9,
+      "dead": 6
     },
     "KIDS": {
       "total": 35,
-      "live": 12,
-      "dead": 23
+      "live": 10,
+      "dead": 25
     },
     "MUSIC": {
       "total": 67,
