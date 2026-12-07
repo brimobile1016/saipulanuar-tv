@@ -1,23 +1,23 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 337,
-  "totalDead": 684,
-  "uptime": "33.01%",
-  "scanDuration": "74.2s",
-  "lastScan": "2026-12-06T22:00:46.882Z",
+  "totalLive": 339,
+  "totalDead": 682,
+  "uptime": "33.20%",
+  "scanDuration": "75.5s",
+  "lastScan": "2026-12-07T02:00:21.996Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 337,
-      "dead": 684
+      "live": 339,
+      "dead": 682
     }
   },
   "channelStatistics": {
     "EVENT 015/MARET/2026": {
       "total": 11,
-      "live": 7,
-      "dead": 4
+      "live": 6,
+      "dead": 5
     },
     "EVENT 014/MARET/2026": {
       "total": 10,
@@ -99,15 +99,15 @@
       "live": 0,
       "dead": 13
     },
-    "📺TV nya KLUB BOLA": {
-      "total": 7,
-      "live": 3,
-      "dead": 4
-    },
     "Sports Visionplus": {
       "total": 12,
       "live": 2,
       "dead": 10
+    },
+    "📺TV nya KLUB BOLA": {
+      "total": 7,
+      "live": 3,
+      "dead": 4
     },
     "HIBURAN": {
       "total": 51,
@@ -156,8 +156,8 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 24,
-      "dead": 54
+      "live": 25,
+      "dead": 53
     },
     "MMA/UFC": {
       "total": 15,
@@ -179,40 +179,40 @@
       "live": 3,
       "dead": 5
     },
-    "News": {
-      "total": 20,
-      "live": 12,
-      "dead": 8
-    },
     "Fashion": {
       "total": 8,
       "live": 5,
       "dead": 3
+    },
+    "News": {
+      "total": 20,
+      "live": 12,
+      "dead": 8
     },
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
       "dead": 4
     },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
-    },
     "🇨🇳 China": {
       "total": 19,
       "live": 0,
       "dead": 19
     },
-    "🇮🇳 Hindi": {
-      "total": 11,
+    "🇧🇳 Brunai": {
+      "total": 2,
       "live": 0,
-      "dead": 11
+      "dead": 2
     },
     "🇯🇵 TV JEPANG": {
       "total": 16,
       "live": 16,
       "dead": 0
+    },
+    "🇮🇳 Hindi": {
+      "total": 11,
+      "live": 0,
+      "dead": 11
     },
     "🇲🇾 Malaysia": {
       "total": 32,
@@ -236,13 +236,13 @@
     },
     "KIDS": {
       "total": 35,
-      "live": 11,
-      "dead": 24
+      "live": 12,
+      "dead": 23
     },
     "MUSIC": {
       "total": 67,
-      "live": 49,
-      "dead": 18
+      "live": 50,
+      "dead": 17
     },
     "TVRI DAERAH": {
       "total": 30,
