@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 335,
-  "totalDead": 686,
-  "uptime": "32.81%",
-  "scanDuration": "64.5s",
-  "lastScan": "2026-12-08T03:42:15.673Z",
+  "totalLive": 334,
+  "totalDead": 687,
+  "uptime": "32.71%",
+  "scanDuration": "34.7s",
+  "lastScan": "2026-12-08T06:51:33.373Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 335,
-      "dead": 686
+      "live": 334,
+      "dead": 687
     }
   },
   "channelStatistics": {
@@ -84,6 +84,11 @@
       "live": 0,
       "dead": 11
     },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
+    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -94,20 +99,15 @@
       "live": 29,
       "dead": 30
     },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
+    "📺TV nya KLUB BOLA": {
+      "total": 7,
+      "live": 3,
+      "dead": 4
     },
     "Sports Visionplus": {
       "total": 12,
       "live": 2,
       "dead": 10
-    },
-    "📺TV nya KLUB BOLA": {
-      "total": 7,
-      "live": 3,
-      "dead": 4
     },
     "HIBURAN": {
       "total": 51,
@@ -119,30 +119,30 @@
       "live": 10,
       "dead": 32
     },
-    "TV STAR SPORT INDIA": {
-      "total": 10,
-      "live": 0,
-      "dead": 10
-    },
     "TV SONY": {
       "total": 7,
       "live": 4,
       "dead": 3
+    },
+    "TV STAR SPORT INDIA": {
+      "total": 10,
+      "live": 0,
+      "dead": 10
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
       "live": 11,
       "dead": 32
     },
-    "SPORTS | BEIN": {
-      "total": 25,
-      "live": 20,
-      "dead": 5
-    },
     "FIFA+": {
       "total": 9,
       "live": 9,
       "dead": 0
+    },
+    "SPORTS | BEIN": {
+      "total": 25,
+      "live": 20,
+      "dead": 5
     },
     "SPORTS | DSTV SUPER": {
       "total": 35,
@@ -189,6 +189,11 @@
       "live": 12,
       "dead": 8
     },
+    "🇧🇳 Brunai": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
+    },
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
@@ -199,20 +204,15 @@
       "live": 0,
       "dead": 19
     },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
+    "🇯🇵 TV JEPANG": {
+      "total": 16,
+      "live": 16,
+      "dead": 0
     },
     "🇮🇳 Hindi": {
       "total": 11,
       "live": 0,
       "dead": 11
-    },
-    "🇯🇵 TV JEPANG": {
-      "total": 16,
-      "live": 16,
-      "dead": 0
     },
     "🇲🇾 Malaysia": {
       "total": 32,
@@ -236,8 +236,8 @@
     },
     "KIDS": {
       "total": 35,
-      "live": 12,
-      "dead": 23
+      "live": 11,
+      "dead": 24
     },
     "MUSIC": {
       "total": 67,
