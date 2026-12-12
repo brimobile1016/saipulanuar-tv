@@ -4,8 +4,8 @@
   "totalLive": 328,
   "totalDead": 693,
   "uptime": "32.13%",
-  "scanDuration": "65.1s",
-  "lastScan": "2026-12-12T07:10:03.312Z",
+  "scanDuration": "47.3s",
+  "lastScan": "2026-12-12T10:41:54.761Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
@@ -19,15 +19,15 @@
       "live": 7,
       "dead": 4
     },
-    "CHAMPIONS TV": {
-      "total": 6,
-      "live": 0,
-      "dead": 6
-    },
     "BWF BADMINTON & VOLLEYBALL": {
       "total": 11,
       "live": 3,
       "dead": 8
+    },
+    "CHAMPIONS TV": {
+      "total": 6,
+      "live": 0,
+      "dead": 6
     },
     "BRI SUPER LEAGUE": {
       "total": 2,
@@ -59,15 +59,15 @@
       "live": 4,
       "dead": 4
     },
-    "LIGA CHAMPION🏆": {
-      "total": 20,
-      "live": 0,
-      "dead": 20
-    },
     "LIGA JERMAN": {
       "total": 7,
       "live": 1,
       "dead": 6
+    },
+    "LIGA CHAMPION🏆": {
+      "total": 20,
+      "live": 0,
+      "dead": 20
     },
     "INDONESIA TV": {
       "total": 65,
@@ -99,15 +99,15 @@
       "live": 0,
       "dead": 13
     },
-    "Sports Visionplus": {
-      "total": 12,
-      "live": 2,
-      "dead": 10
-    },
     "📺TV nya KLUB BOLA": {
       "total": 7,
       "live": 1,
       "dead": 6
+    },
+    "Sports Visionplus": {
+      "total": 12,
+      "live": 2,
+      "dead": 10
     },
     "HIBURAN": {
       "total": 51,
@@ -179,15 +179,15 @@
       "live": 3,
       "dead": 5
     },
-    "Fashion": {
-      "total": 8,
-      "live": 5,
-      "dead": 3
-    },
     "News": {
       "total": 20,
       "live": 12,
       "dead": 8
+    },
+    "Fashion": {
+      "total": 8,
+      "live": 5,
+      "dead": 3
     },
     "🇰🇷 Korengan": {
       "total": 5,
