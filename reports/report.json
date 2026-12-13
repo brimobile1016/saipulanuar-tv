@@ -4,8 +4,8 @@
   "totalLive": 333,
   "totalDead": 688,
   "uptime": "32.62%",
-  "scanDuration": "28.5s",
-  "lastScan": "2026-12-13T00:19:47.613Z",
+  "scanDuration": "56.0s",
+  "lastScan": "2026-12-13T05:41:13.148Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
@@ -29,15 +29,15 @@
       "live": 3,
       "dead": 8
     },
-    "BRI SUPER LEAGUE": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
-    },
     "CHAMPIONS TV": {
       "total": 6,
       "live": 0,
       "dead": 6
+    },
+    "BRI SUPER LEAGUE": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
     },
     "0❗❗❗JOIN KE TELE UNTUK UPDATE PL❗❗❗": {
       "total": 1,
@@ -119,30 +119,30 @@
       "live": 10,
       "dead": 32
     },
-    "TV SONY": {
-      "total": 7,
-      "live": 4,
-      "dead": 3
-    },
     "TV STAR SPORT INDIA": {
       "total": 10,
       "live": 0,
       "dead": 10
+    },
+    "TV SONY": {
+      "total": 7,
+      "live": 4,
+      "dead": 3
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
       "live": 11,
       "dead": 32
     },
-    "FIFA+": {
-      "total": 9,
-      "live": 9,
-      "dead": 0
-    },
     "SPORTS | BEIN": {
       "total": 25,
       "live": 20,
       "dead": 5
+    },
+    "FIFA+": {
+      "total": 9,
+      "live": 9,
+      "dead": 0
     },
     "SPORTS | DSTV SUPER": {
       "total": 35,
@@ -189,11 +189,6 @@
       "live": 12,
       "dead": 8
     },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
-    },
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
@@ -204,20 +199,25 @@
       "live": 0,
       "dead": 19
     },
+    "🇧🇳 Brunai": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
+    },
     "🇯🇵 TV JEPANG": {
       "total": 16,
       "live": 16,
       "dead": 0
     },
-    "🇮🇳 Hindi": {
-      "total": 11,
-      "live": 0,
-      "dead": 11
-    },
     "🇲🇾 Malaysia": {
       "total": 32,
       "live": 6,
       "dead": 26
+    },
+    "🇮🇳 Hindi": {
+      "total": 11,
+      "live": 0,
+      "dead": 11
     },
     "🇸🇬 Singapore": {
       "total": 24,
@@ -254,15 +254,15 @@
       "live": 1,
       "dead": 4
     },
-    "UPCOMING": {
-      "total": 59,
-      "live": 0,
-      "dead": 59
-    },
     "🐓ADU AYAM | SABUNG AYAM": {
       "total": 1,
       "live": 0,
       "dead": 1
+    },
+    "UPCOMING": {
+      "total": 59,
+      "live": 0,
+      "dead": 59
     },
     "LIVE EVENT | AFC Women’s Asian Cup": {
       "total": 1,
