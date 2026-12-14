@@ -3435,5 +3435,12 @@
     "totalLive": 330,
     "totalDead": 691,
     "uptime": "32.32%"
+  },
+  {
+    "timestamp": "2026-12-14T09:05:23.937Z",
+    "totalChannel": 1021,
+    "totalLive": 332,
+    "totalDead": 689,
+    "uptime": "32.52%"
   }
 ]
