@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 329,
-  "totalDead": 692,
-  "uptime": "32.22%",
-  "scanDuration": "72.6s",
-  "lastScan": "2026-12-15T05:25:11.311Z",
+  "totalLive": 331,
+  "totalDead": 690,
+  "uptime": "32.42%",
+  "scanDuration": "53.4s",
+  "lastScan": "2026-12-15T11:35:38.079Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 329,
-      "dead": 692
+      "live": 331,
+      "dead": 690
     }
   },
   "channelStatistics": {
@@ -21,8 +21,8 @@
     },
     "EVENT 014/MARET/2026": {
       "total": 10,
-      "live": 4,
-      "dead": 6
+      "live": 5,
+      "dead": 5
     },
     "CHAMPIONS TV": {
       "total": 6,
@@ -49,15 +49,15 @@
       "live": 0,
       "dead": 25
     },
-    "LIGA SPANYOL": {
-      "total": 8,
-      "live": 4,
-      "dead": 4
-    },
     "LIGA ITALIA": {
       "total": 9,
       "live": 1,
       "dead": 8
+    },
+    "LIGA SPANYOL": {
+      "total": 8,
+      "live": 4,
+      "dead": 4
     },
     "LIGA JERMAN": {
       "total": 7,
@@ -156,8 +156,8 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 25,
-      "dead": 53
+      "live": 24,
+      "dead": 54
     },
     "MMA/UFC": {
       "total": 15,
@@ -186,33 +186,33 @@
     },
     "Fashion": {
       "total": 8,
-      "live": 4,
-      "dead": 4
+      "live": 5,
+      "dead": 3
     },
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
       "dead": 4
     },
-    "🇨🇳 China": {
-      "total": 19,
-      "live": 0,
-      "dead": 19
-    },
     "🇧🇳 Brunai": {
       "total": 2,
       "live": 0,
       "dead": 2
     },
-    "🇮🇳 Hindi": {
-      "total": 11,
+    "🇨🇳 China": {
+      "total": 19,
       "live": 0,
-      "dead": 11
+      "dead": 19
     },
     "🇯🇵 TV JEPANG": {
       "total": 16,
       "live": 16,
       "dead": 0
+    },
+    "🇮🇳 Hindi": {
+      "total": 11,
+      "live": 0,
+      "dead": 11
     },
     "🇲🇾 Malaysia": {
       "total": 32,
@@ -221,8 +221,8 @@
     },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 8,
-      "dead": 16
+      "live": 7,
+      "dead": 17
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -231,13 +231,13 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 9,
-      "dead": 6
+      "live": 10,
+      "dead": 5
     },
     "KIDS": {
       "total": 35,
-      "live": 12,
-      "dead": 23
+      "live": 13,
+      "dead": 22
     },
     "MUSIC": {
       "total": 67,
