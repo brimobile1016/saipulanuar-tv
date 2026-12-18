@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 331,
-  "totalDead": 690,
-  "uptime": "32.42%",
-  "scanDuration": "76.3s",
-  "lastScan": "2026-12-17T23:47:45.557Z",
+  "totalLive": 330,
+  "totalDead": 691,
+  "uptime": "32.32%",
+  "scanDuration": "73.5s",
+  "lastScan": "2026-12-18T15:10:25.606Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 331,
-      "dead": 690
+      "live": 330,
+      "dead": 691
     }
   },
   "channelStatistics": {
@@ -84,6 +84,11 @@
       "live": 0,
       "dead": 11
     },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
+    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -93,11 +98,6 @@
       "total": 59,
       "live": 29,
       "dead": 30
-    },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -156,13 +156,13 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 25,
-      "dead": 53
+      "live": 24,
+      "dead": 54
     },
     "MMA/UFC": {
       "total": 15,
-      "live": 4,
-      "dead": 11
+      "live": 5,
+      "dead": 10
     },
     "Movies": {
       "total": 34,
@@ -179,6 +179,11 @@
       "live": 3,
       "dead": 5
     },
+    "Fashion": {
+      "total": 8,
+      "live": 5,
+      "dead": 3
+    },
     "News": {
       "total": 20,
       "live": 12,
@@ -187,11 +192,6 @@
     "🇰🇷 Korengan": {
       "total": 5,
       "live": 1,
-      "dead": 4
-    },
-    "Fashion": {
-      "total": 8,
-      "live": 4,
       "dead": 4
     },
     "🇨🇳 China": {
@@ -236,13 +236,13 @@
     },
     "KIDS": {
       "total": 35,
-      "live": 12,
-      "dead": 23
+      "live": 13,
+      "dead": 22
     },
     "MUSIC": {
       "total": 67,
-      "live": 49,
-      "dead": 18
+      "live": 46,
+      "dead": 21
     },
     "TVRI DAERAH": {
       "total": 30,
