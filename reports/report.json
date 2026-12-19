@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 334,
-  "totalDead": 687,
-  "uptime": "32.71%",
-  "scanDuration": "51.8s",
-  "lastScan": "2026-12-18T23:50:49.172Z",
+  "totalLive": 329,
+  "totalDead": 692,
+  "uptime": "32.22%",
+  "scanDuration": "36.0s",
+  "lastScan": "2026-12-19T14:25:49.487Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 334,
-      "dead": 687
+      "live": 329,
+      "dead": 692
     }
   },
   "channelStatistics": {
@@ -134,15 +134,15 @@
       "live": 11,
       "dead": 32
     },
-    "FIFA+": {
-      "total": 9,
-      "live": 9,
-      "dead": 0
-    },
     "SPORTS | BEIN": {
       "total": 25,
       "live": 20,
       "dead": 5
+    },
+    "FIFA+": {
+      "total": 9,
+      "live": 9,
+      "dead": 0
     },
     "SPORTS | DSTV SUPER": {
       "total": 35,
@@ -156,8 +156,8 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 25,
-      "dead": 53
+      "live": 24,
+      "dead": 54
     },
     "MMA/UFC": {
       "total": 15,
@@ -189,15 +189,15 @@
       "live": 12,
       "dead": 8
     },
-    "🇰🇷 Korengan": {
-      "total": 5,
-      "live": 1,
-      "dead": 4
-    },
     "🇧🇳 Brunai": {
       "total": 2,
       "live": 0,
       "dead": 2
+    },
+    "🇰🇷 Korengan": {
+      "total": 5,
+      "live": 1,
+      "dead": 4
     },
     "🇨🇳 China": {
       "total": 19,
@@ -236,8 +236,8 @@
     },
     "KIDS": {
       "total": 35,
-      "live": 13,
-      "dead": 22
+      "live": 10,
+      "dead": 25
     },
     "MUSIC": {
       "total": 67,
@@ -246,8 +246,8 @@
     },
     "TVRI DAERAH": {
       "total": 30,
-      "live": 30,
-      "dead": 0
+      "live": 29,
+      "dead": 1
     },
     "LIVE FOOTBALL | XOILACZ AI": {
       "total": 5,
