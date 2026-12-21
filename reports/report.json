@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 331,
-  "totalDead": 690,
-  "uptime": "32.42%",
-  "scanDuration": "35.6s",
-  "lastScan": "2026-12-20T23:46:46.830Z",
+  "totalLive": 332,
+  "totalDead": 689,
+  "uptime": "32.52%",
+  "scanDuration": "65.8s",
+  "lastScan": "2026-12-21T18:01:18.752Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 331,
-      "dead": 690
+      "live": 332,
+      "dead": 689
     }
   },
   "channelStatistics": {
@@ -24,15 +24,15 @@
       "live": 5,
       "dead": 5
     },
-    "BWF BADMINTON & VOLLEYBALL": {
-      "total": 11,
-      "live": 3,
-      "dead": 8
-    },
     "CHAMPIONS TV": {
       "total": 6,
       "live": 0,
       "dead": 6
+    },
+    "BWF BADMINTON & VOLLEYBALL": {
+      "total": 11,
+      "live": 3,
+      "dead": 8
     },
     "BRI SUPER LEAGUE": {
       "total": 2,
@@ -156,8 +156,8 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 25,
-      "dead": 53
+      "live": 24,
+      "dead": 54
     },
     "MMA/UFC": {
       "total": 15,
@@ -186,13 +186,8 @@
     },
     "News": {
       "total": 20,
-      "live": 11,
-      "dead": 9
-    },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
+      "live": 12,
+      "dead": 8
     },
     "🇰🇷 Korengan": {
       "total": 5,
@@ -203,6 +198,11 @@
       "total": 19,
       "live": 0,
       "dead": 19
+    },
+    "🇧🇳 Brunai": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
     },
     "🇯🇵 TV JEPANG": {
       "total": 16,
@@ -231,13 +231,13 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 10,
-      "dead": 5
+      "live": 9,
+      "dead": 6
     },
     "KIDS": {
       "total": 35,
-      "live": 12,
-      "dead": 23
+      "live": 13,
+      "dead": 22
     },
     "MUSIC": {
       "total": 67,
@@ -246,23 +246,23 @@
     },
     "TVRI DAERAH": {
       "total": 30,
-      "live": 29,
-      "dead": 1
+      "live": 30,
+      "dead": 0
     },
     "LIVE FOOTBALL | XOILACZ AI": {
       "total": 5,
       "live": 1,
       "dead": 4
     },
-    "UPCOMING": {
-      "total": 59,
-      "live": 0,
-      "dead": 59
-    },
     "🐓ADU AYAM | SABUNG AYAM": {
       "total": 1,
       "live": 0,
       "dead": 1
+    },
+    "UPCOMING": {
+      "total": 59,
+      "live": 0,
+      "dead": 59
     },
     "LIVE EVENT | AFC Women’s Asian Cup": {
       "total": 1,
