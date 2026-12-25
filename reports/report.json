@@ -4,8 +4,8 @@
   "totalLive": 330,
   "totalDead": 691,
   "uptime": "32.32%",
-  "scanDuration": "60.1s",
-  "lastScan": "2026-12-25T15:52:52.721Z",
+  "scanDuration": "73.4s",
+  "lastScan": "2026-12-25T20:00:24.069Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
@@ -19,6 +19,11 @@
       "live": 7,
       "dead": 4
     },
+    "CHAMPIONS TV": {
+      "total": 6,
+      "live": 0,
+      "dead": 6
+    },
     "EVENT 014/MARET/2026": {
       "total": 10,
       "live": 5,
@@ -28,11 +33,6 @@
       "total": 11,
       "live": 3,
       "dead": 8
-    },
-    "CHAMPIONS TV": {
-      "total": 6,
-      "live": 0,
-      "dead": 6
     },
     "BRI SUPER LEAGUE": {
       "total": 2,
@@ -49,15 +49,15 @@
       "live": 0,
       "dead": 25
     },
-    "LIGA SPANYOL": {
-      "total": 8,
-      "live": 4,
-      "dead": 4
-    },
     "LIGA ITALIA": {
       "total": 9,
       "live": 1,
       "dead": 8
+    },
+    "LIGA SPANYOL": {
+      "total": 8,
+      "live": 4,
+      "dead": 4
     },
     "LIGA JERMAN": {
       "total": 7,
