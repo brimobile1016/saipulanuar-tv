@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 327,
-  "totalDead": 694,
-  "uptime": "32.03%",
-  "scanDuration": "73.0s",
-  "lastScan": "2026-12-26T00:26:58.201Z",
+  "totalLive": 323,
+  "totalDead": 698,
+  "uptime": "31.64%",
+  "scanDuration": "37.0s",
+  "lastScan": "2026-12-26T15:01:27.395Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 327,
-      "dead": 694
+      "live": 323,
+      "dead": 698
     }
   },
   "channelStatistics": {
@@ -39,25 +39,25 @@
       "live": 0,
       "dead": 2
     },
-    "0❗❗❗JOIN KE TELE UNTUK UPDATE PL❗❗❗": {
-      "total": 1,
-      "live": 0,
-      "dead": 1
-    },
     "LIGA INGGRIS": {
       "total": 25,
       "live": 0,
       "dead": 25
     },
-    "LIGA SPANYOL": {
-      "total": 8,
-      "live": 4,
-      "dead": 4
+    "0❗❗❗JOIN KE TELE UNTUK UPDATE PL❗❗❗": {
+      "total": 1,
+      "live": 1,
+      "dead": 0
     },
     "LIGA ITALIA": {
       "total": 9,
       "live": 1,
       "dead": 8
+    },
+    "LIGA SPANYOL": {
+      "total": 8,
+      "live": 4,
+      "dead": 4
     },
     "LIGA JERMAN": {
       "total": 7,
@@ -71,8 +71,8 @@
     },
     "INDONESIA TV": {
       "total": 65,
-      "live": 20,
-      "dead": 45
+      "live": 18,
+      "dead": 47
     },
     "ARENA SPORT": {
       "total": 13,
@@ -84,6 +84,11 @@
       "live": 0,
       "dead": 11
     },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
+    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -93,11 +98,6 @@
       "total": 59,
       "live": 29,
       "dead": 30
-    },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -119,15 +119,15 @@
       "live": 10,
       "dead": 32
     },
-    "TV STAR SPORT INDIA": {
-      "total": 10,
-      "live": 0,
-      "dead": 10
-    },
     "TV SONY": {
       "total": 7,
       "live": 4,
       "dead": 3
+    },
+    "TV STAR SPORT INDIA": {
+      "total": 10,
+      "live": 0,
+      "dead": 10
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
@@ -189,15 +189,15 @@
       "live": 12,
       "dead": 8
     },
-    "🇰🇷 Korengan": {
-      "total": 5,
-      "live": 1,
-      "dead": 4
-    },
     "🇧🇳 Brunai": {
       "total": 2,
       "live": 0,
       "dead": 2
+    },
+    "🇰🇷 Korengan": {
+      "total": 5,
+      "live": 1,
+      "dead": 4
     },
     "🇨🇳 China": {
       "total": 19,
@@ -221,8 +221,8 @@
     },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 9,
-      "dead": 15
+      "live": 5,
+      "dead": 19
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -231,8 +231,8 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 9,
-      "dead": 6
+      "live": 10,
+      "dead": 5
     },
     "KIDS": {
       "total": 35,
@@ -249,11 +249,6 @@
       "live": 30,
       "dead": 0
     },
-    "🐓ADU AYAM | SABUNG AYAM": {
-      "total": 1,
-      "live": 0,
-      "dead": 1
-    },
     "LIVE FOOTBALL | XOILACZ AI": {
       "total": 5,
       "live": 1,
@@ -263,6 +258,11 @@
       "total": 59,
       "live": 0,
       "dead": 59
+    },
+    "🐓ADU AYAM | SABUNG AYAM": {
+      "total": 1,
+      "live": 0,
+      "dead": 1
     },
     "LIVE EVENT | AFC Women’s Asian Cup": {
       "total": 1,
