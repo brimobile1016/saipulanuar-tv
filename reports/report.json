@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 325,
-  "totalDead": 696,
-  "uptime": "31.83%",
-  "scanDuration": "71.1s",
-  "lastScan": "2026-12-28T00:09:40.999Z",
+  "totalLive": 328,
+  "totalDead": 693,
+  "uptime": "32.13%",
+  "scanDuration": "73.0s",
+  "lastScan": "2026-12-28T19:17:28.579Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 325,
-      "dead": 696
+      "live": 328,
+      "dead": 693
     }
   },
   "channelStatistics": {
@@ -24,15 +24,15 @@
       "live": 3,
       "dead": 8
     },
-    "EVENT 014/MARET/2026": {
-      "total": 10,
-      "live": 5,
-      "dead": 5
-    },
     "CHAMPIONS TV": {
       "total": 6,
       "live": 0,
       "dead": 6
+    },
+    "EVENT 014/MARET/2026": {
+      "total": 10,
+      "live": 5,
+      "dead": 5
     },
     "BRI SUPER LEAGUE": {
       "total": 2,
@@ -41,23 +41,23 @@
     },
     "0❗❗❗JOIN KE TELE UNTUK UPDATE PL❗❗❗": {
       "total": 1,
-      "live": 0,
-      "dead": 1
+      "live": 1,
+      "dead": 0
     },
     "LIGA INGGRIS": {
       "total": 25,
       "live": 0,
       "dead": 25
     },
-    "LIGA ITALIA": {
-      "total": 9,
-      "live": 1,
-      "dead": 8
-    },
     "LIGA SPANYOL": {
       "total": 8,
       "live": 4,
       "dead": 4
+    },
+    "LIGA ITALIA": {
+      "total": 9,
+      "live": 1,
+      "dead": 8
     },
     "LIGA JERMAN": {
       "total": 7,
@@ -84,11 +84,6 @@
       "live": 0,
       "dead": 11
     },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
-    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -98,6 +93,11 @@
       "total": 59,
       "live": 29,
       "dead": 30
+    },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -131,8 +131,8 @@
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
-      "live": 10,
-      "dead": 33
+      "live": 11,
+      "dead": 32
     },
     "FIFA+": {
       "total": 9,
@@ -181,8 +181,8 @@
     },
     "Fashion": {
       "total": 8,
-      "live": 4,
-      "dead": 4
+      "live": 5,
+      "dead": 3
     },
     "News": {
       "total": 20,
@@ -221,8 +221,8 @@
     },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 9,
-      "dead": 15
+      "live": 8,
+      "dead": 16
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -236,8 +236,8 @@
     },
     "KIDS": {
       "total": 35,
-      "live": 11,
-      "dead": 24
+      "live": 10,
+      "dead": 25
     },
     "MUSIC": {
       "total": 67,
@@ -246,13 +246,13 @@
     },
     "TVRI DAERAH": {
       "total": 30,
-      "live": 29,
-      "dead": 1
+      "live": 30,
+      "dead": 0
     },
     "LIVE FOOTBALL | XOILACZ AI": {
       "total": 5,
-      "live": 0,
-      "dead": 5
+      "live": 1,
+      "dead": 4
     },
     "🐓ADU AYAM | SABUNG AYAM": {
       "total": 1,
