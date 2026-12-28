@@ -4,8 +4,8 @@
   "totalLive": 325,
   "totalDead": 696,
   "uptime": "31.83%",
-  "scanDuration": "74.4s",
-  "lastScan": "2026-12-27T19:01:04.300Z",
+  "scanDuration": "71.1s",
+  "lastScan": "2026-12-28T00:09:40.999Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
@@ -19,11 +19,6 @@
       "live": 7,
       "dead": 4
     },
-    "CHAMPIONS TV": {
-      "total": 6,
-      "live": 0,
-      "dead": 6
-    },
     "BWF BADMINTON & VOLLEYBALL": {
       "total": 11,
       "live": 3,
@@ -34,6 +29,11 @@
       "live": 5,
       "dead": 5
     },
+    "CHAMPIONS TV": {
+      "total": 6,
+      "live": 0,
+      "dead": 6
+    },
     "BRI SUPER LEAGUE": {
       "total": 2,
       "live": 0,
@@ -41,8 +41,8 @@
     },
     "0❗❗❗JOIN KE TELE UNTUK UPDATE PL❗❗❗": {
       "total": 1,
-      "live": 1,
-      "dead": 0
+      "live": 0,
+      "dead": 1
     },
     "LIGA INGGRIS": {
       "total": 25,
@@ -84,6 +84,11 @@
       "live": 0,
       "dead": 11
     },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
+    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -93,11 +98,6 @@
       "total": 59,
       "live": 29,
       "dead": 30
-    },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -179,15 +179,15 @@
       "live": 3,
       "dead": 5
     },
+    "Fashion": {
+      "total": 8,
+      "live": 4,
+      "dead": 4
+    },
     "News": {
       "total": 20,
       "live": 12,
       "dead": 8
-    },
-    "Fashion": {
-      "total": 8,
-      "live": 5,
-      "dead": 3
     },
     "🇰🇷 Korengan": {
       "total": 5,
@@ -221,8 +221,8 @@
     },
     "🇸🇬 Singapore": {
       "total": 24,
-      "live": 8,
-      "dead": 16
+      "live": 9,
+      "dead": 15
     },
     "🇵🇭 Philippines": {
       "total": 5,
@@ -231,13 +231,13 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 8,
-      "dead": 7
+      "live": 9,
+      "dead": 6
     },
     "KIDS": {
       "total": 35,
-      "live": 10,
-      "dead": 25
+      "live": 11,
+      "dead": 24
     },
     "MUSIC": {
       "total": 67,
@@ -251,8 +251,8 @@
     },
     "LIVE FOOTBALL | XOILACZ AI": {
       "total": 5,
-      "live": 1,
-      "dead": 4
+      "live": 0,
+      "dead": 5
     },
     "🐓ADU AYAM | SABUNG AYAM": {
       "total": 1,
