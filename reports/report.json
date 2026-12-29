@@ -1,16 +1,16 @@
 {
   "totalPlaylist": 1,
   "totalChannel": 1021,
-  "totalLive": 325,
-  "totalDead": 696,
-  "uptime": "31.83%",
-  "scanDuration": "78.1s",
-  "lastScan": "2026-12-29T03:10:15.861Z",
+  "totalLive": 327,
+  "totalDead": 694,
+  "uptime": "32.03%",
+  "scanDuration": "45.2s",
+  "lastScan": "2026-12-29T16:40:33.091Z",
   "playlistStatistics": {
     "full": {
       "total": 1021,
-      "live": 325,
-      "dead": 696
+      "live": 327,
+      "dead": 694
     }
   },
   "channelStatistics": {
@@ -24,15 +24,15 @@
       "live": 5,
       "dead": 5
     },
-    "BWF BADMINTON & VOLLEYBALL": {
-      "total": 11,
-      "live": 3,
-      "dead": 8
-    },
     "CHAMPIONS TV": {
       "total": 6,
       "live": 0,
       "dead": 6
+    },
+    "BWF BADMINTON & VOLLEYBALL": {
+      "total": 11,
+      "live": 3,
+      "dead": 8
     },
     "BRI SUPER LEAGUE": {
       "total": 2,
@@ -84,6 +84,11 @@
       "live": 0,
       "dead": 11
     },
+    "HUB PREMIER & HUB SPORTS": {
+      "total": 13,
+      "live": 0,
+      "dead": 13
+    },
     "ASTRO": {
       "total": 1,
       "live": 0,
@@ -93,11 +98,6 @@
       "total": 59,
       "live": 29,
       "dead": 30
-    },
-    "HUB PREMIER & HUB SPORTS": {
-      "total": 13,
-      "live": 0,
-      "dead": 13
     },
     "📺TV nya KLUB BOLA": {
       "total": 7,
@@ -119,15 +119,15 @@
       "live": 10,
       "dead": 32
     },
-    "TV STAR SPORT INDIA": {
-      "total": 10,
-      "live": 0,
-      "dead": 10
-    },
     "TV SONY": {
       "total": 7,
       "live": 4,
       "dead": 3
+    },
+    "TV STAR SPORT INDIA": {
+      "total": 10,
+      "live": 0,
+      "dead": 10
     },
     "🇮🇳 SPORTS | INDIA": {
       "total": 43,
@@ -156,13 +156,13 @@
     },
     "SPORTS PREMIUM": {
       "total": 78,
-      "live": 24,
-      "dead": 54
+      "live": 25,
+      "dead": 53
     },
     "MMA/UFC": {
       "total": 15,
-      "live": 4,
-      "dead": 11
+      "live": 5,
+      "dead": 10
     },
     "Movies": {
       "total": 34,
@@ -179,15 +179,20 @@
       "live": 3,
       "dead": 5
     },
+    "Fashion": {
+      "total": 8,
+      "live": 4,
+      "dead": 4
+    },
     "News": {
       "total": 20,
       "live": 12,
       "dead": 8
     },
-    "Fashion": {
-      "total": 8,
-      "live": 5,
-      "dead": 3
+    "🇧🇳 Brunai": {
+      "total": 2,
+      "live": 0,
+      "dead": 2
     },
     "🇰🇷 Korengan": {
       "total": 5,
@@ -198,11 +203,6 @@
       "total": 19,
       "live": 0,
       "dead": 19
-    },
-    "🇧🇳 Brunai": {
-      "total": 2,
-      "live": 0,
-      "dead": 2
     },
     "🇯🇵 TV JEPANG": {
       "total": 16,
@@ -231,18 +231,18 @@
     },
     "Ukhuwah Islamiyah": {
       "total": 15,
-      "live": 10,
-      "dead": 5
+      "live": 9,
+      "dead": 6
     },
     "KIDS": {
       "total": 35,
-      "live": 11,
-      "dead": 24
+      "live": 10,
+      "dead": 25
     },
     "MUSIC": {
       "total": 67,
-      "live": 46,
-      "dead": 21
+      "live": 49,
+      "dead": 18
     },
     "TVRI DAERAH": {
       "total": 30,
@@ -254,15 +254,15 @@
       "live": 1,
       "dead": 4
     },
-    "🐓ADU AYAM | SABUNG AYAM": {
-      "total": 1,
-      "live": 0,
-      "dead": 1
-    },
     "UPCOMING": {
       "total": 59,
       "live": 0,
       "dead": 59
+    },
+    "🐓ADU AYAM | SABUNG AYAM": {
+      "total": 1,
+      "live": 0,
+      "dead": 1
     },
     "LIVE EVENT | AFC Women’s Asian Cup": {
       "total": 1,
